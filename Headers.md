@@ -84,3 +84,6 @@
     "                                                                               ",
   }
 ```
+You could also use headers from
+[dashboard-nvim](https://github.com/glepnir/dashboard-nvim/wiki/Ascii-Header-Text)
+You just have to replace the `[]`with `{}`and remove the `\`.
